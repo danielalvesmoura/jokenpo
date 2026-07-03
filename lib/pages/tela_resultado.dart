@@ -98,7 +98,7 @@ class TelaResultado extends StatelessWidget {
               Column(
                 children: [
                   Text(
-                    "Jogador",
+                    "Computador",
                     style: TextStyle(
                       decoration: TextDecoration.none,
                       color: Colors.black,

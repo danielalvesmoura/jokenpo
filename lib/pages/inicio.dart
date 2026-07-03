@@ -13,8 +13,14 @@ class Inicio extends StatelessWidget {
 
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          Image.asset('images/pedra.png'),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Image.asset('images/inicio.png',width: 500,),
+            ],
+          ),
           ElevatedButton(
             onPressed: () {
               context.go('/game');
